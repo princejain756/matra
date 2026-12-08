@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "matra"
+version = "0.1.0"
+description = "Verified Unicode repair for broken Indic PDFs"
+requires-python = ">=3.12"
+dependencies = ["pikepdf>=10.0", "fonttools>=4.55", "uharfbuzz>=0.45", "pypdfium2>=5.0", "pymupdf>=1.25", "numpy>=2.0", "pillow>=11.0", "click>=8.1"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+matra = "matra.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+verify/pdfjs-harness/node_modules/
+corpus/wild_raw/
+dist/
+build/
+*.egg-info/
+.DS_Store
