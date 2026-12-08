@@ -1,3 +1,3 @@
-# 01 understand
+# Stage 01: Understand
 
-Status: Planned / In Progress. Record dated artifacts and provenance here. Do not label a capability Verified until its reproducible evidence is linked.
+- [Wild Corpus Forensics](wild-corpus-forensics.md): Inventory and binary forensic breakdown of 14 independently sourced public PDFs (`corpus/manifest.jsonl`), exposing 8 concrete Day-1 defects across font classification, `/ToUnicode` semantics, Type3 dictionary serialization, and signature-first fail-closed blocking.
